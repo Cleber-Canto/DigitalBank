@@ -1,0 +1,17 @@
+
+target/
+*.jar
+*.war
+*.class
+node_modules/
+.next/
+out/
+.env
+.env.local
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+HELP.md
+EOF
